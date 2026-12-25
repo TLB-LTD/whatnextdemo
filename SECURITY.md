@@ -1,6 +1,6 @@
 # SECURITY.md — WhatNext demo
 
-Người chịu trách nhiệm: chưa chốt. Cập nhật: 2026-12-25.
+Người chịu trách nhiệm: chủ dự án (chốt 2026-12-25). Cập nhật: 2026-12-25.
 
 Demo tĩnh công khai trên GitHub Pages: không backend, không đăng nhập, không thu dữ liệu. Trạng thái chỉ nằm trong `localStorage` của trình duyệt người xem. Font tải từ Google Fonts.
 
@@ -9,4 +9,4 @@ Demo tĩnh công khai trên GitHub Pages: không backend, không đăng nhập, 
 
 ## Báo lỗ hổng
 
-Kênh nhận riêng: chưa chốt. Không kèm dữ liệu nhạy cảm vào issue công khai.
+Người trong nhóm mở issue ở tracker riêng tư của TLB. Không mô tả lỗ hổng hay kèm dữ liệu nhạy cảm trong issue công khai của repo này.
